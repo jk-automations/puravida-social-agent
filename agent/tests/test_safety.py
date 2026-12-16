@@ -81,8 +81,10 @@ class ValidatePost(unittest.TestCase):
 
 class GateAndTool(unittest.TestCase):
     def test_when_predicate(self):
-        self.assertTrue(A._needs_approval(SimpleNamespace(tool_call={"args": GOOD})))
-        self.assertFalse(A._needs_approval(SimpleNamespace(tool_call={"args": bad(account="nope")})))
+        # _needs_approval validates against the real clock, so the date must always be in the future (GOOD's fixed 2026-11-10 aged out)
+        future = (datetime.now(A.OWNER_TZ) + timedelta(days=3)).replace(microsecond=0).isoformat()
+        self.assertTrue(A._needs_approval(SimpleNamespace(tool_call={"args": bad(scheduled_for=future)})))
+        self.assertFalse(A._needs_approval(SimpleNamespace(tool_call={"args": bad(account="nope", scheduled_for=future)})))
 
     def test_tool_refuses_invalid_and_queue_unchanged(self):
         with tempfile.TemporaryDirectory() as d:

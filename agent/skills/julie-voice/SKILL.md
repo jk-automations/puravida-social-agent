@@ -36,3 +36,13 @@ Read it before drafting anything longer than a reply.
 - Funny class videos: 39-59 likes, 😂-chain comments.
 - Founder letter: 86 likes / 19 comments.
 - Flyer-style promo: 4-7 likes. Never draft in that direction.
+
+<!-- GENERIC-LANGUAGE-RULES -->
+## Voseo y ortografía (siempre)
+- Voseo costarricense: vos tenés, podés, querés, sos; mirá, probá, decime,
+  contame, avisame, "¿te animás?". Nunca tuteo (tienes, puedes, quieres).
+- Todas las tildes, la ñ, ¿ y ¡. Sin palabras técnicas en inglés ni nombres de
+  herramientas en lo que ve Julie: gancho, texto, hashtags, formato, fecha y hora.
+- Todo borrador termina con una línea clara: no se publica ni se envía nada
+  hasta que Julie lo apruebe.
+<!-- /GENERIC-LANGUAGE-RULES -->
